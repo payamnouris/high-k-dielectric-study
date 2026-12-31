@@ -1,0 +1,6 @@
+SiO2 reference: EOT=4.0000 nm; C/A=0.008632833 F/m²; log10(T)=-20.6044492
+HfO2, matched EOT: EOT=4.0000 nm; C/A=0.008632833 F/m²; log10(T)=-86.4623263
+HfO2 + 1 nm SiO2: EOT=5.0000 nm; C/A=0.006906266 F/m²; log10(T)=-81.1589997
+Redesigned bilayer: EOT=4.0000 nm; C/A=0.008632833 F/m²; log10(T)=-60.0125614
+Validated 604 sweep values. Maximum absolute log10 error: 9.81e-13
+Numerical consistency verified. No experimental validation is implied.
